@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerpncrypt",
+        "uuid": 10629280,
+        "checksum": "fxc6o"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "production"
+    }
+}
